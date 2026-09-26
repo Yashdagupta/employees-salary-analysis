@@ -1,36 +1,39 @@
-# Employees-salary-analysis
-Employees salary analysis using Python ,Numpy and Pandas
+# Student Marks Analysis 📊
 
-## Description
-This project analyzes employee salaries using **Python**, **Pandas**, and **NumPy**.  
-It is designed to help HR or managers quickly understand employee salary patterns, identify high and low earners, and calculate bonuses for experienced employees.
+## 📌 Description
 
----
+This project analyzes student marks and academic performance using Python, NumPy, and Pandas. It focuses on handling, analyzing, and comparing student marks to understand overall performance.
 
-## Features
-- Filter employees based on salary, department, and experience
-- Identify high and low salary employees
-- Calculate bonuses for employees with experience over 5 years
-- Sort employees by salary or performance rating
-- Generate summary statistics (average, max, min salary)
-- Easily expandable for additional analysis or visualization
+## 🎯 Objectives
 
----
+- Analyze student marks and academic performance
+- Calculate and compare student marks
+- Find relevant patterns in the marks data
+- Perform data manipulation and analysis
+- Generate meaningful insights from the dataset
 
-## Technologies Used
-- **Python 3.x**
-- **Pandas** (for data manipulation and analysis)
-- **NumPy** (for numerical calculations and operations)
+## 🛠️ Tools & Technologies
 
----
+- Python
+- NumPy
+- Pandas
+- Jupyter Notebook
 
-## How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/employees-salary-analysis.git
+## 📊 Analysis Performed
 
-#3 run the script
-python employees_salary_analysis.py
+- Data handling using NumPy
+- Data manipulation using Pandas
+- Student marks analysis
+- Calculation and comparison of marks
+- Analysis of student performance
+- Extracting relevant insights from the dataset
 
-##Author
-Yashda Gupta
+## 🔍 Key Insights
+
+The project provides insights into student performance by analyzing and comparing marks using Python, NumPy, and Pandas.
+
+## 👩‍💻 Author
+
+**Yashda Gupta**
+
+B.Tech AIML Student | Aspiring Data Analyst
